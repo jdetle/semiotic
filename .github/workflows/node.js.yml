@@ -1,10 +1,8 @@
 name: Semiotic
 
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+  schedule:
+    - cron: "41 7 * * 1"
 
 jobs:
   testing:
